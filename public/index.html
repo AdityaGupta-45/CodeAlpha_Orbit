@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Orbit · Home</title>
+  <link rel="icon" href="/assets/orbit.svg">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/social.css">
+  <link rel="stylesheet" href="/gallery.css">
+  <script src="/app.js" defer></script>
+  <script src="/discover.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="layout">
+      <a class="brand" href="#home"><img src="/assets/orbit.svg" width="41" height="41" alt="">Orbit</a>
+      <form id="search" role="search">
+        <span data-icon="search"></span>
+        <input type="search" maxlength="80" name="q" placeholder="Search people, posts and #hashtags" aria-label="Search people, posts and hashtags">
+      </form>
+      <div class="header-actions">
+        <button data-act="theme" id="theme" aria-label="Dark mode" title="Switch theme"></button>
+        <div id="account"></div>
+      </div>
+    </div>
+  </header>
+  <div class="layout body">
+    <aside class="left">
+      <nav aria-label="Main navigation">
+        <a href="#home" data-page="home"><span data-icon="home"></span>Home</a>
+        <a href="#explore" data-page="explore"><span data-icon="compass"></span>Explore</a>
+        <a href="#people" data-page="people"><span data-icon="users"></span>People <em id="number"></em></a>
+        <a href="#tags" data-page="tags" class="secondary-nav"><span data-icon="hash"></span>Hashtags</a>
+        <button data-page="activity" data-act="activity" class="secondary-nav"><span data-icon="bell"></span>Activity</button>
+        <button data-page="saved" data-act="saved" class="secondary-nav"><span data-icon="save"></span>Bookmarks</button>
+        <button data-page="profile" data-act="mine" class="secondary-nav"><span data-icon="person"></span>My profile</button>
+        <button data-act="create" class="primary"><span data-icon="plus"></span>New post</button>
+        <button class="more" data-act="more"><span data-icon="menu"></span>More</button>
+      </nav>
+    </aside>
+    <main id="content"><p class="quiet" role="status">Loading posts…</p></main>
+    <aside class="right" aria-label="Discover">
+      <section class="panel suggestions">
+        <div class="between"><h2>Who to follow</h2><a href="#people">See all</a></div>
+        <div id="suggestions"></div>
+      </section>
+      <section class="panel trends">
+        <div class="between"><h2>Trending hashtags</h2><a href="#tags">See all</a></div>
+        <div id="topics"></div>
+      </section>
+      <p class="footnote">Orbit · Local demo</p>
+    </aside>
+  </div>
+  <dialog id="dialog" aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
